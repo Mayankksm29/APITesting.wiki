@@ -5,10 +5,10 @@ API is the brain of our connected world. It is the set of tools, protocols, stan
 
 
 # What to be tested
-Status code of api's (200,400,500,502 etc)
-Response time of an api
-Exploring boundary conditions and ensuring that the test harness varies parameters of the API calls in ways that verify functionality and expose failures.
-Return Value based on input condition - The return value from the API's are checked based on the input condition.
-Verify if the API is updating any data structure.
-Verifying the Sequence of API calls and check if the API's produce useful results from successive calls.
-Authorization and authentication
+* Status code of api's (200,400,500,502 etc)
+* Response time of an api
+* Exploring boundary conditions and ensuring that the test harness varies parameters of the API calls in ways that verify functionality and expose failures.
+* Return Value based on input condition - The return value from the API's are checked based on the input condition.
+* Verify if the API is updating any data structure.
+* Verifying the Sequence of API calls and check if the API's produce useful results from successive calls.
+* Authorization and authentication
